@@ -277,4 +277,14 @@ sort((a, b) => b.rating - a.rating).
 slice(0,3).
 map((item)=>{return { name: item.name }});
 
-console.log(topElectronicProducts);
+// console.log(topElectronicProducts);
+
+ const topFoodItem=rawApiData.filter((product)=>product.category==="Food").sort((a,b)=>b.rating-a.rating).slice(0,3).map((item)=>({name: item.name}));
+ 
+
+ console.log(topFoodItem);
+
+
+
+
+
